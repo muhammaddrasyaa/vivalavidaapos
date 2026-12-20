@@ -1,5 +1,8 @@
 {
   "description": "Streamline operations for mini soccer venues with a modern POS, asset management, staff attendance tracking, and financial reporting for admins and cashiers.",
+  "icons": {
+    "icon": "/logo-black.png"
+  },
   "robots": {
     "index": false
   },
